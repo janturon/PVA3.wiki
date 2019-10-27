@@ -1,0 +1,1 @@
+SPŠ B3.I PVA &copy; Jan Turoň, 2019
